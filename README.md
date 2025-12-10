@@ -1,8 +1,3 @@
-Here is a **clean, professional, GitHub-ready README.md** for your **SoilVision** project — based fully on your project report and optimized for hackathons, developers, and judges.
-
-You can copy-paste this directly into your `README.md` in your repo.
-
----
 
 # 🌱 **SoilVision — AI-Powered Soil Analysis & Crop Recommendation System**
 
@@ -248,10 +243,3 @@ By combining **computer vision, machine learning, real-time weather APIs, and AI
 * Reduce soil test waiting time from days to seconds
 
 ---
-
-If you want, I can also:
-✅ Format this README with badges, emojis, collapsible sections
-✅ Add screenshots + demo GIFs
-✅ Generate a beautiful cover image for the repo
-
-Just tell me!
